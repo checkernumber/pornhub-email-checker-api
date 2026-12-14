@@ -1,32 +1,6 @@
-# CheckNumber Pornhub Email Checker API
-> Official integration context for the documented product.
+# CheckNumber Pornhub Email Checker — historical examples
 
-## Canonical resources
-- [pornhub](openapi.yaml)
+Historical CheckNumber examples for Pornhub Email Checker. No current public API contract is published here. Do not use the old limits or examples as current API instructions.
 
-## Contract facts
-- API base URL: https://api.checknumber.ai
-- Authentication: `X-API-Key` request header
-- API key environment variable: `CHECKNUMBER_API_KEY`
-- Processing mode: async_bulk
-- Current prices are not embedded; use the official pricing page.
-
-## Products
-- `pornhub`: Email Checker · input `email` · fields: email, activated
-
-## Safety
-- Process only identifiers you are authorized to verify.
-- Do not expose API keys in browser code or commit secrets.
-- An undetermined result is not a confirmed negative.
-
-Last reviewed: 2026-10-30.
-
-## Upload and billing limits verified 2026-10-30
-
-- `pornhub`: upload 1–10,000,000 entries; minimum billable quantity 500.
-
-Upload minimum and minimum billable quantity are different. A smaller accepted upload can still be billed at the stated minimum; a wholly failed task with zero processed entries is not charged a minimum. A billable quantity of 0 means no billing floor. Check current pricing before submitting.
-
-## Hosted product guide
-
-The previous product-specific hosted guide is unavailable. The local [OpenAPI contract](openapi.yaml) and this repository’s request/response facts are the integration reference for this product. An unrelated product page is not a substitute.
+- Current product information: https://checknumber.ai/products
+- Public API reference: https://docs.checknumber.ai/

@@ -3,9 +3,9 @@
   "brand": "CheckNumber",
   "slug": "pornhub-email-checker-api",
   "repository": "checkernumber/pornhub-email-checker-api",
-  "description": "Asynchronous file-based Pornhub checks.",
+  "description": "Historical CheckNumber examples for Pornhub Email Checker. No current public API contract is published here.",
   "official_site": "https://checknumber.ai",
-  "landing_page": "https://checknumber.ai/products/pornhub",
+  "landing_page": null,
   "canonical_docs": null,
   "dashboard": "https://platform.checknumber.ai",
   "base_url": "https://api.checknumber.ai",
@@ -14,20 +14,7 @@
     "type": "api_key",
     "header": "X-API-Key"
   },
-  "endpoints": {
-    "create_task": {
-      "method": "POST",
-      "path": "/v1/tasks"
-    },
-    "get_task": {
-      "method": "POST",
-      "path": "/v1/gettasks"
-    },
-    "balance": {
-      "method": "GET",
-      "path": "/v1/balance"
-    }
-  },
+  "endpoints": {},
   "input": {
     "file_format": "text file, one valid email address per line according to task type"
   },
@@ -35,7 +22,7 @@
     {
       "task_type": "pornhub",
       "name": "Email Checker",
-      "doc_slug": "pornhub-checker",
+      "doc_slug": null,
       "input_kind": "email",
       "min_numbers": 1,
       "max_numbers": 10000000,
@@ -44,13 +31,14 @@
         "activated"
       ],
       "min_billable_numbers": 500,
-      "available": true,
-      "product_id": 77
+      "product_id": 77,
+      "status": "historical"
     }
   ],
   "pricing_url": "https://checknumber.ai/pricing",
   "maintainer": "CheckNumber",
   "license": "MIT",
-  "last_reviewed": "2026-10-30",
-  "documentation_status": "product_specific_hosted_guide_unavailable"
+  "last_reviewed": "2026-12-14",
+  "documentation_status": "product_specific_hosted_guide_unavailable",
+  "status": "historical"
 }
